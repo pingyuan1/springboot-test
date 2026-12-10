@@ -14,6 +14,7 @@ public class HelloController {
         result.put("code", 200);
         result.put("message", "Hello! Postman 调通啦！");
         result.put("data", "后端环境配置完美运行");
+        System.out.println("测试一下。。。。。。。");
         return result;
     }
 }
